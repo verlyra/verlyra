@@ -1,40 +1,52 @@
 <h2 align="center">૮ ˶ᵔ ᵕ ᵔ˶ ა Hiyaa, I'm Verly 🌻🌸</h2>
 
-<p align="center">🌸 Computer Science Student • 🔐 Cybersecurity Enthusiast • 💻 Web Developer • 🎨 Digital Creative</p>
+<p align="center">Computer Science Student • Software Engineer • Full-Stack Developer</p>
 
 ---
 
 ### 🧁 About Me
-I’m a Computer Science student passionate about technology, cybersecurity, and digital creativity.  
-I love solving problems, learning new things, and building meaningful projects that make an impact ✨  
-A fast learner, adaptable, and always excited to collaborate and grow together 🌱
+I'm a final-year Computer Science student at Universitas Budi Luhur with a strong passion for software engineering and modern web development.
+
+I enjoy building end-to-end applications, from designing intuitive user interfaces and developing scalable backend systems to deploying production-ready applications. I'm passionate about creating software that is clean, maintainable, and delivers meaningful user experiences.
+
+Recently, I've been working on full-stack web applications, business software, educational simulation platforms, and interactive digital products.
+
 
 ---
 
-### 🛠 Languages & Tools
+## 🧸 Tech Stack
 
-#### 💻 Programming & Development
+### Languages
+
 <p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-F7DF1E?style=for-the-badge&logo=python&logoColor=blue"/>
-  <img src="https://img.shields.io/badge/Java-E34F26?style=for-the-badge&logo=coffeescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-FFD600?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-F06529?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=ts,js,python,java,php,c,cpp"/>
 </p>
 
-#### 🛠 Tools
+### Frontend
+
 <p>
-  <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-8134AF?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Canva-20C4CB?style=for-the-badge&logo=canva&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,figma"/>
 </p>
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,laravel"/>
+</p>
+
+### Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql"/>
+<img src="https://img.shields.io/badge/Turso-4FF8D2?style=for-the-badge"/>
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,linux,docker,vercel,vscode"/>
+</p>
+
 
 ---
 
