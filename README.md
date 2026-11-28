@@ -2,6 +2,10 @@
 
 <p align="center">Computer Science Student • Software Engineer • Full-Stack Developer</p>
 
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=verlyra&label=Profile%20Views&color=ff69b4&style=flat-square"/>
+</p>
+
 ---
 
 ### 🧁 About Me
@@ -31,20 +35,26 @@ Recently, I've been working on full-stack web applications, business software, e
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel"/>
+<img src="https://skillicons.dev/icons?i=nodejs,go,express,laravel"/>
 </p>
 
-### Database
+### Database & Caching
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql"/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis"/>
 <img src="https://img.shields.io/badge/Turso-4FF8D2?style=for-the-badge"/>
+</p>
+
+### DevOps & Infrastructure
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,linux,debian,cloudflare,vercel"/>
 </p>
 
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,linux,docker,vercel,vscode"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
 </p>
 
 
