@@ -80,7 +80,3 @@ Recently, I've been working on full-stack web applications, business software, e
 ### 📫 Contact Me
 📩 **Email:** verlyaulia26@gmail.com  
 🔗 **LinkedIn:** https://linkedin.com/in/verlyra
-
----
-
-<p align="center"><i>$ ./build_me.sh — compiling confidence & passion 💻✨</i></p>
