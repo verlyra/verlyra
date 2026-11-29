@@ -72,6 +72,12 @@ Recently, I've been working on full-stack web applications, business software, e
 
 ---
 
+### ⏱️ Weekly Coding Activity
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+---
+
 ### 📫 Contact Me
 📩 **Email:** verlyaulia26@gmail.com  
 🔗 **LinkedIn:** https://linkedin.com/in/verlyra
