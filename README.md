@@ -15,6 +15,19 @@ I enjoy building end-to-end applications, from designing intuitive user interfac
 
 Recently, I've been working on full-stack web applications, business software, educational simulation platforms, and interactive digital products.
 
+---
+
+### 🌸 GitHub Profile Summary
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=verlyra&theme=tokyonight" width="98%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=verlyra&theme=tokyonight" width="48%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=verlyra&theme=tokyonight&utcOffset=7" width="48%"/>
+
+</div>
 
 ---
 
@@ -56,34 +69,6 @@ Recently, I've been working on full-stack web applications, business software, e
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode"/>
 </p>
-
-
----
-
-### 📊 GitHub Stats
-<div align="center">
-
-<a href="#"><img src="https://github-readme-streak-stats-eight.vercel.app?user=verlyra&theme=tokyonight&hide_border=true" width="48%"/></a>
-
-</div>
-
----
-
-### 🍓 Most-used languages
-<div align="center">
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=verlyra&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-### 📈 Activity Graph
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=verlyra&theme=tokyo-night&hide_border=true&area=true)
-
-</div>
 
 ---
 
