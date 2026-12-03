@@ -72,10 +72,18 @@ Recently, I've been working on full-stack web applications, business software, e
 
 ---
 
-### ⏱️ Weekly Coding Activity
+### 🌸 GitHub Statistics
 
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
+<div align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=verlyra&layout=compact&theme=dracula&langs_count=6" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=verlyra&theme=dracula" />
+</div>
+
 ---
 
 ### 📫 Contact Me
